@@ -1,0 +1,22 @@
+[
+  {
+    "slug": "heritage-language-research-orientation-2026",
+    "title": "Heritage & Language Research Orientation",
+    "description": "An introductory session for Native American youth interested in research internships focused on cultural heritage and language preservation. Learn about application requirements, mentorship, and community protocols.",
+    "location": "2012 R St NW, Washington, DC (and virtual option)",
+    "startDate": "2026-09-15T14:00:00.000Z",
+    "registrationOpen": true,
+    "featured": true,
+    "capacity": 50
+  },
+  {
+    "slug": "annual-gathering-ancient-traditions-2026",
+    "title": "Annual Gathering on Ancient Traditions",
+    "description": "A day of seminars, workshops, and dialogue connecting elders, scholars, and youth around living traditions, sustainability, and intergenerational learning—in partnership with ICCS USA.",
+    "location": "Washington, DC",
+    "startDate": "2026-11-08T10:00:00.000Z",
+    "registrationOpen": false,
+    "featured": true,
+    "capacity": null
+  }
+]
