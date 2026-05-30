@@ -1,0 +1,69 @@
+import NextAuth from "next-auth";
+import Credentials from "next-auth/providers/credentials";
+import bcrypt from "bcryptjs";
+import { prisma } from "@/lib/db";
+import { authConfig } from "@/lib/auth.config";
+import type { Role } from "@prisma/client";
+
+declare module "next-auth" {
+  interface User {
+    role: Role;
+  }
+  interface Session {
+    user: {
+      id: string;
+      email: string;
+      name?: string | null;
+      role: Role;
+    };
+  }
+}
+
+declare module "@auth/core/jwt" {
+  interface JWT {
+    role?: Role;
+    id?: string;
+  }
+}
+
+export const { handlers, auth, signIn, signOut } = NextAuth({
+  ...authConfig,
+  providers: [
+    Credentials({
+      credentials: {
+        email: { label: "Email", type: "email" },
+        password: { label: "Password", type: "password" },
+      },
+      async authorize(credentials) {
+        if (!credentials?.email || !credentials?.password) return null;
+
+        const user = await prisma.user.findUnique({
+          where: { email: String(credentials.email).toLowerCase() },
+        });
+        if (!user) return null;
+
+        const valid = await bcrypt.compare(
+          String(credentials.password),
+          user.passwordHash
+        );
+        if (!valid) return null;
+
+        return {
+          id: user.id,
+          email: user.email,
+          name: user.name,
+          role: user.role,
+        };
+      },
+    }),
+  ],
+});
+
+export async function requireAuth(minRole?: "EDITOR" | "SUPER_ADMIN") {
+  const session = await auth();
+  if (!session?.user) return null;
+  if (minRole === "SUPER_ADMIN" && session.user.role !== "SUPER_ADMIN") {
+    return null;
+  }
+  return session;
+}

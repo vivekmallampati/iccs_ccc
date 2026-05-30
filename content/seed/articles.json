@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Mother Earth in Indigenous Worldviews",
+    "slug": "mother-earth-indigenous-worldviews",
+    "excerpt": "Across Native nations, the land is understood not as property to exploit but as a living relative whose care shapes identity, ceremony, and daily practice.",
+    "tags": ["values", "sustainability", "indigenous"],
+    "featured": true,
+    "body": "<p>In many Indigenous traditions, Earth is honored as a nurturing, life-giving force—much like a human mother. This relationship is not merely symbolic; it is a cornerstone of identity that shapes ceremonies, governance, and stewardship.</p><h2>Reciprocity, not extraction</h2><p>Sustainable living in these worldviews begins with reciprocity: taking only what is needed, giving thanks, and restoring balance. Youth learning language and heritage often reconnect with land-based teachings that reinforce this ethic.</p><h2>Why it matters for research</h2><p>Research internships at our center encourage students to explore how Indigenous values inform contemporary environmental policy, community health, and intergenerational education—always with respect for tribal sovereignty and protocols.</p>"
+  },
+  {
+    "title": "Language Revitalization and Cultural Survival",
+    "slug": "language-revitalization-cultural-survival",
+    "excerpt": "When a language thrives, so do songs, laws, stories, and ways of knowing. Language programs are among the most powerful tools for cultural continuity.",
+    "tags": ["language", "heritage", "youth"],
+    "featured": true,
+    "body": "<p>Indigenous languages encode relationships—to land, kin, and the sacred—that cannot be fully translated. Revitalization efforts led by tribal nations combine immersion schools, elder mentorship, and digital tools designed by and for communities.</p><h2>Youth as language carriers</h2><p>Native American youth play a vital role as learners and teachers. Internships may support documentation projects, curriculum development, or community workshops—always under community guidance.</p><h2>Ethical engagement</h2><p>Researchers must follow tribal research protocols, obtain appropriate permissions, and center community benefit over academic extraction.</p>"
+  },
+  {
+    "title": "Intergenerational Learning in Living Traditions",
+    "slug": "intergenerational-learning-living-traditions",
+    "excerpt": "Elders and youth together sustain ancestral knowledge systems that offer insight for ecological and social challenges today.",
+    "tags": ["traditions", "education", "community"],
+    "featured": false,
+    "body": "<p>ICCS Global convenes elders, knowledge keepers, and scholars across continents. The Charles Curtis Center extends this spirit by creating spaces where Native youth learn from mentors in heritage, governance, and ceremony.</p><p>Intergenerational learning is not nostalgia—it is active transmission of responsibility, skill, and story.</p>"
+  },
+  {
+    "title": "Sustainability Through Traditional Ecological Knowledge",
+    "slug": "traditional-ecological-knowledge-sustainability",
+    "excerpt": "Fire stewardship, seasonal harvesting, and clan-based governance offer models for resilience in a changing climate.",
+    "tags": ["sustainability", "ecology", "research"],
+    "featured": true,
+    "body": "<p>Traditional Ecological Knowledge (TEK) reflects generations of observation and practice. From controlled burns to reciprocal harvesting, Indigenous land management demonstrates that sustainability is cultural as well as technical.</p><p>Our research internships invite students to study these systems respectfully, citing community partners and published tribal sources.</p>"
+  },
+  {
+    "title": "Charles Curtis and the Kaw Nation Legacy",
+    "slug": "charles-curtis-kaw-nation-legacy",
+    "excerpt": "Understanding the first Native American Vice President means honoring the Kaw people and the complex history of Indigenous participation in U.S. politics.",
+    "tags": ["history", "charles-curtis", "kaw"],
+    "featured": false,
+    "body": "<p>Charles Curtis (1860–1936), an enrolled citizen of the Kaw Nation, served as the 31st Vice President of the United States. His life reflects both achievement and the contradictions of federal Indian policy during his era.</p><p>The Center named in his honor seeks to uplift Indigenous leadership today—grounded in community values rather than assimilation.</p>"
+  },
+  {
+    "title": "Building Research Partnerships with Tribal Nations",
+    "slug": "research-partnerships-tribal-nations",
+    "excerpt": "Ethical research begins with relationship, transparency, and shared benefit for the communities whose knowledge is studied.",
+    "tags": ["research", "ethics", "partnerships"],
+    "featured": false,
+    "body": "<p>Whether documenting oral histories or studying ecological practices, researchers must establish MOUs, follow IRB and tribal review processes, and return findings in accessible formats.</p><p>Our internship program trains youth in these standards from the start—preparing the next generation of culturally grounded scholars.</p>"
+  }
+]
