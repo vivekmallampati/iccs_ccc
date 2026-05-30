@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { Button } from "@/components/ui/Button";
+import { CccsLogo } from "@/components/ui/CccsLogo";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
@@ -29,13 +30,8 @@ export function Header() {
         Skip to content
       </a>
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
-        <Link href="/" className="max-w-[200px] sm:max-w-none">
-          <span className="block text-lg font-bold leading-tight text-forest-900 font-serif md:text-xl">
-            Charles Curtis Center
-          </span>
-          <span className="hidden text-xs text-charcoal-700 sm:block">
-            World Ancient Traditions & Cultural Heritage
-          </span>
+        <Link href="/" className="max-w-[280px] sm:max-w-none shrink-0">
+          <CccsLogo variant="light" priority />
         </Link>
 
         <nav className="hidden items-center gap-6 lg:flex" aria-label="Main navigation">

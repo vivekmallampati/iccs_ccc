@@ -1,6 +1,11 @@
 import { prisma } from "@/lib/db";
 
-export type StorySection = { heading: string; body: string };
+export type StorySection = {
+  heading: string;
+  body: string;
+  imageUrl?: string;
+  imageCredit?: string;
+};
 export type StoryLink = { title: string; url: string; description?: string };
 
 export async function getPublishedStories() {

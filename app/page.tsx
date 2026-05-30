@@ -5,12 +5,16 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 import { FadeIn } from "@/components/ui/FadeIn";
 import { getFeaturedArticles } from "@/features/articles/queries";
 import { getFeaturedEvents } from "@/features/events/queries";
+import { getPublishedStories } from "@/features/stories/queries";
+import { IccsAffiliation } from "@/components/layout/IccsAffiliation";
+import { StoryImageTitle } from "@/components/stories/StoryImageTitle";
 import { formatDate } from "@/lib/utils";
 
 export default async function HomePage() {
-  const [articles, events] = await Promise.all([
+  const [articles, events, stories] = await Promise.all([
     getFeaturedArticles(3),
     getFeaturedEvents(2),
+    getPublishedStories(),
   ]);
 
   return (
@@ -41,18 +45,9 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <section className="border-b border-sand-200 bg-sand-200 py-4">
-        <div className="mx-auto max-w-6xl px-4 text-center text-sm text-charcoal-700 sm:px-6">
-          Affiliated with{" "}
-          <a
-            href="https://www.iccsglobal.org/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-semibold text-forest-800 underline"
-          >
-            ICCS Global
-          </a>{" "}
-          — International Center for Cultural Studies · 501(c)(3) through ICCS USA
+      <section className="border-b border-sand-200 bg-sand-200 py-5">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6">
+          <IccsAffiliation centered />
         </div>
       </section>
 
@@ -129,6 +124,36 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
+
+      {stories.length > 0 && (
+        <section className="bg-white py-16 md:py-24">
+          <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+            <SectionHeader
+              title="Native American Stories"
+              subtitle="Explore the lives of leaders who defended their nations, languages, and homelands."
+            />
+            <div className="grid gap-8 md:grid-cols-3">
+              {stories.map((story) =>
+                story.heroImageUrl ? (
+                  <StoryImageTitle
+                    key={story.id}
+                    title={story.title}
+                    subtitle={story.subtitle}
+                    imageUrl={story.heroImageUrl}
+                    href={`/stories/${story.slug}`}
+                    size="card"
+                  />
+                ) : null
+              )}
+            </div>
+            <div className="mt-8 text-center">
+              <Button href="/stories" variant="outline">
+                View All Stories
+              </Button>
+            </div>
+          </div>
+        </section>
+      )}
 
       {events.length > 0 && (
         <section className="bg-white py-16 md:py-24">

@@ -1,7 +1,7 @@
-import Image from "next/image";
 import Link from "next/link";
 import { PageHero } from "@/components/ui/PageHero";
 import { FadeIn } from "@/components/ui/FadeIn";
+import { StoryImageTitle } from "@/components/stories/StoryImageTitle";
 import { getPublishedStories } from "@/features/stories/queries";
 import type { Metadata } from "next";
 
@@ -28,33 +28,25 @@ export default async function StoriesPage() {
         <div className="grid gap-8 md:grid-cols-3">
           {stories.map((story, i) => (
             <FadeIn key={story.id} delay={i * 0.1}>
-              <Link
-                href={`/stories/${story.slug}`}
-                className="group block overflow-hidden rounded-lg border border-sand-200 bg-white shadow-sm transition hover:shadow-md"
-              >
-                {story.heroImageUrl && (
-                  <div className="relative aspect-[4/3] bg-sand-200">
-                    <Image
-                      src={story.heroImageUrl}
-                      alt=""
-                      fill
-                      className="object-cover transition group-hover:scale-105"
-                      sizes="(max-width: 768px) 100vw, 33vw"
-                    />
-                  </div>
-                )}
-                <div className="p-6">
-                  <h2 className="text-xl font-bold text-forest-900 group-hover:text-clay-600">
-                    {story.title}
-                  </h2>
+              {story.heroImageUrl ? (
+                <StoryImageTitle
+                  title={story.title}
+                  subtitle={story.subtitle}
+                  imageUrl={story.heroImageUrl}
+                  href={`/stories/${story.slug}`}
+                  size="card"
+                />
+              ) : (
+                <Link
+                  href={`/stories/${story.slug}`}
+                  className="block rounded-lg border border-sand-200 bg-white p-6 shadow-sm hover:shadow-md"
+                >
+                  <h2 className="text-xl font-bold text-forest-900">{story.title}</h2>
                   {story.subtitle && (
                     <p className="mt-2 text-sm text-charcoal-700">{story.subtitle}</p>
                   )}
-                  <p className="mt-4 text-sm font-semibold text-forest-800">
-                    Read story →
-                  </p>
-                </div>
-              </Link>
+                </Link>
+              )}
             </FadeIn>
           ))}
         </div>

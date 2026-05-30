@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
@@ -6,6 +5,7 @@ import {
   parseStoryLinks,
   parseStorySections,
 } from "@/features/stories/queries";
+import { StoryImageTitle, StorySectionImage } from "@/components/stories/StoryImageTitle";
 import { Button } from "@/components/ui/Button";
 import type { Metadata } from "next";
 
@@ -15,7 +15,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const story = await getStoryBySlug(slug);
   if (!story) return { title: "Story" };
-  return { title: story.title, description: story.intro.slice(0, 160) };
+  return {
+    title: story.title,
+    description: story.intro.slice(0, 160),
+    openGraph: story.heroImageUrl
+      ? { images: [{ url: story.heroImageUrl, alt: story.title }] }
+      : undefined,
+  };
 }
 
 export default async function StoryDetailPage({ params }: Props) {
@@ -28,35 +34,32 @@ export default async function StoryDetailPage({ params }: Props) {
 
   return (
     <>
-      <section className="bg-forest-900 text-white">
-        <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
-          <Link href="/stories" className="text-sm text-clay-500 hover:text-clay-600">
-            ← All Stories
-          </Link>
-          <h1 className="mt-4 text-4xl font-bold md:text-5xl">{story.title}</h1>
-          {story.subtitle && (
-            <p className="mt-3 text-xl text-sand-200">{story.subtitle}</p>
-          )}
-        </div>
-      </section>
+      <div className="relative">
+        <Link
+          href="/stories"
+          className="absolute left-4 top-4 z-10 rounded-md bg-black/40 px-3 py-2 text-sm font-medium text-white backdrop-blur hover:bg-black/60 md:left-8 md:top-8"
+        >
+          ← All Stories
+        </Link>
 
-      {story.heroImageUrl && (
-        <div className="relative mx-auto max-w-4xl -mt-8 px-4 sm:px-6">
-          <div className="relative aspect-video overflow-hidden rounded-lg shadow-lg">
-            <Image
-              src={story.heroImageUrl}
-              alt={story.title}
-              fill
-              className="object-cover"
-              priority
-              sizes="(max-width: 896px) 100vw, 896px"
-            />
-          </div>
-          {story.imageCredit && (
-            <p className="mt-2 text-center text-xs text-charcoal-700">{story.imageCredit}</p>
-          )}
-        </div>
-      )}
+        {story.heroImageUrl ? (
+          <StoryImageTitle
+            title={story.title}
+            subtitle={story.subtitle}
+            imageUrl={story.heroImageUrl}
+            imageCredit={story.imageCredit}
+            size="hero"
+            className="rounded-none"
+          />
+        ) : (
+          <section className="bg-forest-900 px-4 py-16 text-white md:px-8">
+            <h1 className="mx-auto max-w-6xl text-4xl font-bold md:text-5xl">{story.title}</h1>
+            {story.subtitle && (
+              <p className="mx-auto mt-3 max-w-6xl text-xl text-sand-200">{story.subtitle}</p>
+            )}
+          </section>
+        )}
+      </div>
 
       <article className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
         <p className="text-lg leading-relaxed text-charcoal-700">{story.intro}</p>
@@ -85,8 +88,15 @@ export default async function StoryDetailPage({ params }: Props) {
           <section
             key={section.heading}
             id={section.heading.toLowerCase().replace(/\s+/g, "-")}
-            className="mb-10 scroll-mt-24"
+            className="mb-12 scroll-mt-24"
           >
+            {section.imageUrl && (
+              <StorySectionImage
+                src={section.imageUrl}
+                alt={section.heading}
+                credit={section.imageCredit}
+              />
+            )}
             <h2 className="text-2xl font-bold text-forest-900">{section.heading}</h2>
             <p className="mt-4 leading-relaxed text-charcoal-700">{section.body}</p>
           </section>

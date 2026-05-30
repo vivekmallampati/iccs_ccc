@@ -35,7 +35,7 @@ export function StoryForm({ story }: { story?: Story }) {
           name="sections"
           required
           rows={8}
-          defaultValue={story ? JSON.stringify(story.sections, null, 2) : '[{"heading":"","body":""}]'}
+          defaultValue={story ? JSON.stringify(story.sections, null, 2) : '[{"heading":"","body":"","imageUrl":"","imageCredit":""}]'}
           className="mt-1 w-full rounded border px-3 py-2 font-mono text-sm"
         />
       </div>

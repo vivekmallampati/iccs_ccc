@@ -3,22 +3,28 @@
     "slug": "sitting-bull",
     "title": "Sitting Bull",
     "subtitle": "Hunkpapa Lakota leader and defender of his people",
-    "heroImageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Sitting_Bull_-_edit1.jpg/440px-Sitting_Bull_-_edit1.jpg",
-    "imageCredit": "Public domain, via Wikimedia Commons",
+    "heroImageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Sitting_Bull_-_edit1.jpg/960px-Sitting_Bull_-_edit1.jpg",
+    "imageCredit": "Sitting Bull, c. 1885. Public domain, via Wikimedia Commons.",
     "sortOrder": 1,
     "intro": "Sitting Bull (Tȟatȟáŋka Íyotake, c. 1831–1890) was a Hunkpapa Lakota holy man and leader who resisted U.S. government policies that threatened Lakota sovereignty, territory, and way of life. He is remembered for his spiritual leadership, courage, and commitment to his nation.",
     "sections": [
       {
         "heading": "Early life and leadership",
-        "body": "Born in what is now South Dakota, Sitting Bull gained respect as a warrior and spiritual leader among the Hunkpapa Lakota. He advocated for traditional ways of life and unity among Indigenous nations facing pressure from westward expansion."
+        "body": "Born in what is now South Dakota, Sitting Bull gained respect as a warrior and spiritual leader among the Hunkpapa Lakota. He advocated for traditional ways of life and unity among Indigenous nations facing pressure from westward expansion.",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Lakota_Elders.jpg/960px-Lakota_Elders.jpg",
+        "imageCredit": "Lakota elders, 1899. Public domain, via Wikimedia Commons."
       },
       {
         "heading": "Battle of the Little Bighorn",
-        "body": "In 1876, Sitting Bull played a central spiritual role in the gathering of Lakota, Cheyenne, and Arapaho forces at the Battle of the Little Bighorn (Greasy Grass). Though he did not fight in the battle itself, his vision and leadership helped inspire the coalition's resistance."
+        "body": "In 1876, Sitting Bull played a central spiritual role in the gathering of Lakota, Cheyenne, and Arapaho forces at the Battle of the Little Bighorn (Greasy Grass). Though he did not fight in the battle itself, his vision and leadership helped inspire the coalition's resistance.",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Custer_Battlefield_crop.jpg/960px-Custer_Battlefield_crop.jpg",
+        "imageCredit": "Little Bighorn Battlefield. Public domain, via Wikimedia Commons."
       },
       {
         "heading": "Later years and legacy",
-        "body": "After years of resistance, Sitting Bull surrendered in 1881. He later joined Buffalo Bill's Wild West Show to share Lakota culture with audiences. He was killed in 1890 during an attempt to arrest him amid fears surrounding the Ghost Dance movement. Today he is honored as a symbol of Indigenous resilience and sovereignty."
+        "body": "After years of resistance, Sitting Bull surrendered in 1881. He later joined Buffalo Bill's Wild West Show to share Lakota culture with audiences. He was killed in 1890 during an attempt to arrest him amid fears surrounding the Ghost Dance movement. Today he is honored as a symbol of Indigenous resilience and sovereignty.",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Standing_Rock_Sioux_Flag.svg/960px-Standing_Rock_Sioux_Flag.svg.png",
+        "imageCredit": "Standing Rock Sioux Tribe flag. Via Wikimedia Commons."
       }
     ],
     "externalLinks": [
@@ -43,22 +49,28 @@
     "slug": "crazy-horse",
     "title": "Crazy Horse",
     "subtitle": "Oglala Lakota war leader and symbol of resistance",
-    "heroImageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Crazy_Horse_%28sculpture%29_closeup.jpg/440px-Crazy_Horse_%28sculpture%29_closeup.jpg",
-    "imageCredit": "Crazy Horse Memorial sculpture; photo via Wikimedia Commons",
+    "heroImageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Crazy_Horse_Memorial%2C_Black_Hills%2C_SD.jpg/960px-Crazy_Horse_Memorial%2C_Black_Hills%2C_SD.jpg",
+    "imageCredit": "Crazy Horse Memorial, Black Hills, South Dakota. Photo via Wikimedia Commons (CC BY-SA).",
     "sortOrder": 2,
     "intro": "Crazy Horse (Tȟašúŋke Witkó, c. 1840–1877) was an Oglala Lakota war leader known for his humility, bravery, and fierce defense of Lakota homelands. He fought to protect his people's way of life during a period of intense conflict with the United States.",
     "sections": [
       {
         "heading": "A warrior's path",
-        "body": "Crazy Horse grew up during a time of rapid change and conflict on the Great Plains. He became known for his tactical skill in battle and his personal modesty—often refusing photographs and living simply despite his fame as a warrior."
+        "body": "Crazy Horse grew up during a time of rapid change and conflict on the Great Plains. He became known for his tactical skill in battle and his personal modesty—often refusing photographs and living simply despite his fame as a warrior.",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Crazy_Horse_%28sculpture%29_closeup.jpg/960px-Crazy_Horse_%28sculpture%29_closeup.jpg",
+        "imageCredit": "Crazy Horse Memorial sculpture closeup. Via Wikimedia Commons."
       },
       {
         "heading": "Defender of the Lakota homeland",
-        "body": "He fought in several engagements, including the Fetterman Fight and the Battle of the Little Bighorn. Crazy Horse believed deeply in preserving Lakota territory and independence from U.S. control."
+        "body": "He fought in several engagements, including the Fetterman Fight and the Battle of the Little Bighorn. Crazy Horse believed deeply in preserving Lakota territory and independence from U.S. control.",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Black_Hills%2C_South_Dakota.jpg/960px-Black_Hills%2C_South_Dakota.jpg",
+        "imageCredit": "Black Hills, South Dakota — sacred Lakota homeland. Via Wikimedia Commons."
       },
       {
         "heading": "Remembering Crazy Horse today",
-        "body": "Crazy Horse surrendered in 1877 and died later that year at Fort Robinson, Nebraska, under disputed circumstances. The Crazy Horse Memorial in the Black Hills honors his legacy. The Oglala Lakota Nation continues to preserve his memory as a leader who gave everything for his people."
+        "body": "Crazy Horse surrendered in 1877 and died later that year at Fort Robinson, Nebraska, under disputed circumstances. The Crazy Horse Memorial in the Black Hills honors his legacy. The Oglala Lakota Nation continues to preserve his memory as a leader who gave everything for his people.",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Oglala_Sioux_flag.svg/960px-Oglala_Sioux_flag.svg.png",
+        "imageCredit": "Oglala Sioux Tribe flag. Via Wikimedia Commons."
       }
     ],
     "externalLinks": [
@@ -83,22 +95,28 @@
     "slug": "john-ross",
     "title": "John Ross",
     "subtitle": "Principal Chief of the Cherokee Nation",
-    "heroImageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/John_Ross_%28Cherokee_chief%29.jpg/440px-John_Ross_%28Cherokee_chief%29.jpg",
-    "imageCredit": "Public domain, via Wikimedia Commons",
+    "heroImageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/John_Ross_%28Cherokee_chief%29.jpg/800px-John_Ross_%28Cherokee_chief%29.jpg",
+    "imageCredit": "John Ross, Principal Chief of the Cherokee Nation. Public domain, via Wikimedia Commons.",
     "sortOrder": 3,
     "intro": "John Ross (1790–1866) was Principal Chief of the Cherokee Nation for nearly four decades. Of Scottish and Cherokee ancestry, he led his nation through some of the most difficult chapters in Cherokee history, including the Trail of Tears.",
     "sections": [
       {
         "heading": "Leadership and diplomacy",
-        "body": "Ross was raised within Cherokee society in present-day Tennessee. He became a skilled diplomat and advocate, using legal and political channels to defend Cherokee sovereignty and land rights against growing pressure from the state of Georgia and the U.S. government."
+        "body": "Ross was raised within Cherokee society in present-day Tennessee. He became a skilled diplomat and advocate, using legal and political channels to defend Cherokee sovereignty and land rights against growing pressure from the state of Georgia and the U.S. government.",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/New_Echota_Cherokee_National_Capitol.jpg/960px-New_Echota_Cherokee_National_Capitol.jpg",
+        "imageCredit": "New Echota, former Cherokee capital in Georgia. Via Wikimedia Commons."
       },
       {
         "heading": "Resistance to removal",
-        "body": "Ross fought tirelessly against the Indian Removal Act and the forced relocation of the Cherokee people. Despite winning support in the U.S. Supreme Court (Worcester v. Georgia, 1832), President Andrew Jackson's policies ultimately prevailed."
+        "body": "Ross fought tirelessly against the Indian Removal Act and the forced relocation of the Cherokee people. Despite winning support in the U.S. Supreme Court (Worcester v. Georgia, 1832), President Andrew Jackson's policies ultimately prevailed.",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Trail_of_tears.jpg/960px-Trail_of_tears.jpg",
+        "imageCredit": "Trail of Tears historical illustration. Public domain, via Wikimedia Commons."
       },
       {
         "heading": "Trail of Tears and legacy",
-        "body": "Between 1838 and 1839, thousands of Cherokee were forcibly marched west on the Trail of Tears. Ross lost his own wife during the journey. He continued to lead the Cherokee Nation in Indian Territory (present-day Oklahoma) until his death. His legacy endures in Cherokee governance, culture, and the ongoing strength of the Cherokee Nation."
+        "body": "Between 1838 and 1839, thousands of Cherokee were forcibly marched west on the Trail of Tears. Ross lost his own wife during the journey. He continued to lead the Cherokee Nation in Indian Territory (present-day Oklahoma) until his death. His legacy endures in Cherokee governance, culture, and the ongoing strength of the Cherokee Nation.",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Cherokee_Nation_Seal.svg/960px-Cherokee_Nation_Seal.svg.png",
+        "imageCredit": "Cherokee Nation seal. Via Wikimedia Commons."
       }
     ],
     "externalLinks": [

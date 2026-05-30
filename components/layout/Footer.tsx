@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { NewsletterForm } from "@/components/forms/NewsletterForm";
+import { CccsLogo } from "@/components/ui/CccsLogo";
+import { IccsFooterLink } from "@/components/layout/IccsAffiliation";
 
 const quickLinks = [
   { href: "/internships", label: "Internships" },
@@ -18,25 +20,16 @@ export function Footer() {
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-3">
           <div>
-            <h2 className="text-xl font-bold text-white font-serif">
-              Charles Curtis Center
-            </h2>
+            <Link href="/" aria-label="Charles Curtis Center home">
+              <CccsLogo variant="dark" />
+            </Link>
             <p className="mt-3 text-sm text-sand-200">
               2012 R St NW, Washington, DC 20009, USA
             </p>
             <p className="mt-2 text-sm text-sand-200">
               Operates under ICCS USA 501(c)(3)
             </p>
-            <p className="mt-4">
-              <a
-                href="https://www.iccsglobal.org/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sm font-medium text-clay-500 hover:text-clay-600 underline"
-              >
-                Parent organization: ICCS Global →
-              </a>
-            </p>
+            <IccsFooterLink />
           </div>
 
           <div>
