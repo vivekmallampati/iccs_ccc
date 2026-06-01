@@ -6,7 +6,7 @@ import { getPublishedStories } from "@/features/stories/queries";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Native American Stories",
+  title: "Indigenous Stories",
   description: "Educational profiles of Indigenous leaders with links to authoritative resources.",
 };
 
@@ -16,7 +16,7 @@ export default async function StoriesPage() {
   return (
     <>
       <PageHero
-        title="Native American Stories"
+        title="Indigenous Stories"
         subtitle="Learn about leaders who shaped history. These educational summaries honor Indigenous histories—tribal nations remain the authoritative sources for their own stories."
       />
       <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">

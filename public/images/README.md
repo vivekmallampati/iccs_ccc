@@ -2,14 +2,15 @@
 
 Drop your final logo files here. SVG placeholders are included until PNG versions are added.
 
-## Charles Curtis Center (this site)
+## Global RISE Center (this site)
 
 | File | Use |
 |------|-----|
-| `cccs-logo.png` | Header, admin login (light background) |
-| `cccs-logo-dark.png` | Footer (dark background) |
-| `cccs-logo.svg` | Placeholder until PNG is added |
-| `cccs-logo-dark.svg` | Placeholder for footer until PNG is added |
+| `rise-logo.png` | **Official logo** — header, admin login, footer (on white pill) |
+| `rise-logo-dark.png` | Optional alternate; falls back to `rise-logo.png` |
+| `rise-logo.svg` | Fallback if PNG is missing |
+
+Official artwork: rising sun and globe emblem with Global RISE wordmark and motto.
 
 ## ICCS Global (parent organization)
 

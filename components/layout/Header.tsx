@@ -3,15 +3,16 @@
 import Link from "next/link";
 import { useState } from "react";
 import { Button } from "@/components/ui/Button";
-import { CccsLogo } from "@/components/ui/CccsLogo";
+import { RiseLogo } from "@/components/ui/RiseLogo";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
+  { href: "/research", label: "Research" },
   { href: "/internships", label: "Internships" },
   { href: "/stories", label: "Stories" },
-  { href: "/articles", label: "Research" },
+  { href: "/articles", label: "Articles" },
   { href: "/events", label: "Events" },
   { href: "/member", label: "Member" },
   { href: "/donate", label: "Donate" },
@@ -30,8 +31,8 @@ export function Header() {
         Skip to content
       </a>
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
-        <Link href="/" className="max-w-[280px] sm:max-w-none shrink-0">
-          <CccsLogo variant="light" priority />
+        <Link href="/" className="shrink-0" aria-label="Global RISE Center home">
+          <RiseLogo variant="light" size="header" priority />
         </Link>
 
         <nav className="hidden items-center gap-6 lg:flex" aria-label="Main navigation">

@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Events",
-  description: "Seminars, workshops, and gatherings at the Charles Curtis Center.",
+  description: "Seminars, workshops, and gatherings at Global RISE Center.",
 };
 
 export default async function EventsPage() {
@@ -16,7 +16,7 @@ export default async function EventsPage() {
     <>
       <PageHero
         title="Events"
-        subtitle="Join us for orientations, workshops, and gatherings on cultural heritage and ancient traditions."
+        subtitle="Join us for orientations, workshops, and gatherings on Indigenous knowledge, stewardship, and cultural resilience."
       />
       <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-6 md:grid-cols-2">

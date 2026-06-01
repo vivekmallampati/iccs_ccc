@@ -2,89 +2,177 @@ import { PageHero } from "@/components/ui/PageHero";
 import { FadeIn } from "@/components/ui/FadeIn";
 import { Button } from "@/components/ui/Button";
 import type { Metadata } from "next";
+import {
+  SITE_ACRONYM,
+  SITE_FULL_NAME,
+  SITE_SHORT_NAME,
+  TAGLINE,
+  MOTTO,
+  LAUNCH_DATE,
+  FOUNDATIONAL_PRINCIPLES,
+  EXPECTED_IMPACT,
+  GLOBAL_COMMUNITIES,
+} from "@/content/global-rise";
 
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Learn about Charles Curtis, the Kaw Nation, and our center for world ancient traditions and cultural heritage.",
+    "Global RISE advances Indigenous knowledge, cultural resilience, and community empowerment through research, education, and global partnerships.",
 };
 
 export default function AboutPage() {
   return (
     <>
       <PageHero
-        title="About the Center"
-        subtitle="Honoring Charles Curtis and the living traditions of Native nations and cultures worldwide."
+        title={`About ${SITE_ACRONYM}`}
+        subtitle={TAGLINE}
       />
       <div className="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8 prose-content">
         <FadeIn>
-          <h2>Who is Charles Curtis?</h2>
+          <h2>Our Belief</h2>
           <p>
-            Charles Curtis is the only Vice President of the United States who was
-            Native American. He served as the 31st Vice President under President Herbert
-            Hoover from 1929 to 1933.
+            {SITE_FULL_NAME} ({SITE_ACRONYM}) is founded upon a simple but
+            profound belief: that the wisdom of Indigenous peoples is not merely a
+            part of our past, but an essential guide for our present and future.
+            Despite geographic separation, Indigenous cultures often share common
+            values of community, respect for nature, stewardship, ceremony,
+            reciprocity, and connection to the sacred.
           </p>
+
+          <h2>Why Global RISE?</h2>
           <ul>
             <li>
-              <strong>Tribal affiliation:</strong> Enrolled citizen of the Kaw Nation
-              (Kansa), with Kaw heritage through his maternal line.
+              <strong>Global</strong> conveys international reach across every
+              inhabited continent.
             </li>
             <li>
-              <strong>Early life:</strong> Born in the Kansas Territory in 1860, Curtis
-              lived with his maternal grandmother on the Kaw reservation and learned to
-              speak the Kaw language.
+              <strong>Research Institute</strong> signals scholarly credibility
+              and rigorous inquiry.
             </li>
             <li>
-              <strong>Political career:</strong> Before the vice presidency, he served in
-              the U.S. House of Representatives and as Senate Majority Leader.
+              <strong>Indigenous Stewardship</strong> reveals the power of
+              Indigenous knowledge systems for land, water, and biodiversity.
+            </li>
+            <li>
+              <strong>Empowerment</strong> emphasizes action and impact—not
+              research and documentation alone.
             </li>
           </ul>
-
-          <h2>Our Purpose</h2>
           <p>
-            The Charles Curtis Center for World Ancient Traditions and Cultural Heritage
-            is a Washington, DC-based initiative committed to fostering deeper
-            understanding of living and ancient traditions—especially the heritage of
-            Native American nations, language preservation, and sustainable relationships
-            with Mother Earth.
+            The acronym RISE is symbolic: Indigenous peoples, cultures, and
+            knowledge systems—rising into visibility and recognition. We advance
+            Indigenous knowledge, cultural resilience, and community empowerment
+            through research, education, and global partnerships.
+          </p>
+
+          <h2>Why the Rising Sun?</h2>
+          <p>
+            The sun is a powerful symbol found across Indigenous cultures and
+            continents. It represents knowledge, life, growth, resilience, and
+            hope. Just as one sun shines upon all peoples, Indigenous communities
+            around the world share enduring values—despite global spread, the sun
+            connects us through wisdom.
           </p>
           <p>
-            We provide seminars, workshops, podcasts, and an annual conference; offer
-            perspectives on contemporary issues; and host research internships for Native
-            American youth.
+            Our logo concept—a rising sun with a globe and communities gathered
+            around it—reflects illumination of Indigenous knowledge and
+            empowerment of future generations. {MOTTO}
+          </p>
+          <p className="text-sm">{GLOBAL_COMMUNITIES}</p>
+
+          <h2>Summer Solstice Launch — {LAUNCH_DATE}</h2>
+          <p>
+            For millennia, Indigenous communities and ancient civilizations have
+            recognized the solstice as a time of reflection, gratitude, renewal,
+            and connection to the natural world. Launching {SITE_SHORT_NAME} on
+            the Summer Solstice reflects our commitment to bringing light to
+            histories that have too often been overlooked, elevating voices that
+            have too often been marginalized, and illuminating pathways toward a
+            more sustainable and inclusive future.
+          </p>
+          <p>
+            As the sun reaches its zenith, we launch with humility, respect, and
+            hope—honoring the wisdom of ancestors, supporting the leaders of
+            today, and inspiring future generations to learn from the world&apos;s
+            oldest living knowledge traditions.
+          </p>
+
+          <h2>Foundational Philosophy</h2>
+          <p>
+            One Sun. Many Ancient Communities. Across continents and centuries,
+            Indigenous peoples have developed diverse yet interconnected ways of
+            understanding humanity&apos;s relationship with nature, community,
+            spirituality, and knowledge. While languages, customs, and histories
+            differ, many Indigenous traditions share common principles:
+          </p>
+          <ul>
+            {FOUNDATIONAL_PRINCIPLES.map((p) => (
+              <li key={p}>{p}</li>
+            ))}
+          </ul>
+          <p>
+            {SITE_ACRONYM} seeks to illuminate these shared principles while
+            honoring the uniqueness of each community.
+          </p>
+
+          <h2>Vision</h2>
+          <p>
+            To advance, preserve, and elevate Indigenous knowledge systems
+            worldwide through research, education, collaboration, and innovation—
+            creating pathways for cultural resilience, environmental stewardship,
+            and community empowerment.
+          </p>
+
+          <h2>Mission</h2>
+          <p>
+            To serve as a global platform connecting Indigenous communities,
+            scholars, practitioners, policymakers, and future leaders in the study
+            and advancement of traditional knowledge, cultural heritage, and
+            sustainable futures.
+          </p>
+
+          <h2>Vision by 2035</h2>
+          <p>
+            To become the leading global research hub connecting Indigenous
+            knowledge holders, researchers, educators, artists, and youth from every
+            inhabited continent in a collaborative effort to preserve heritage,
+            strengthen cultural resilience, and apply ancestral wisdom to
+            contemporary global challenges.
+          </p>
+
+          <h2>Expected Impact</h2>
+          <p>{SITE_ACRONYM} aims to become a leading international center for:</p>
+          <ul>
+            {EXPECTED_IMPACT.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+          <p>
+            By bringing together ancient wisdom and modern research, we seek to
+            demonstrate that solutions to many of humanity&apos;s future challenges
+            may be found within the knowledge systems that have sustained
+            communities for generations.
           </p>
 
           <h2>Organizational Structure</h2>
           <p>
-            The Center operates under the 501(c)(3) of ICCS USA and is affiliated with{" "}
-            <a href="https://www.iccsglobal.org/" target="_blank" rel="noopener noreferrer">
+            {SITE_SHORT_NAME} operates under the 501(c)(3) of ICCS USA and is
+            affiliated with{" "}
+            <a
+              href="https://www.iccsglobal.org/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               ICCS Global
             </a>
             . We are based at 2012 R St NW, Washington, DC 20009, USA.
           </p>
-          <p>
-            An advisory committee includes elders and representatives of ancient traditions
-            and local DC-area organizations working to revive cultural heritage. An
-            executive committee of 5–7 volunteers supports programs under the guidance of
-            an Executive Director.
-          </p>
-
-          <h2>World Ancient Traditions</h2>
-          <p>
-            Ancient traditions encompass the foundational beliefs, social structures, and
-            customs of early human societies—including Native American nations, African
-            civilizations, Australian Aboriginal cultures (among the oldest continuous
-            living cultures on Earth), European pre-Christian traditions, and Dharmic
-            paths across Asia and beyond.
-          </p>
-          <p>
-            Across these traditions, Mother Earth is understood as a nurturing,
-            life-giving force. Our work invites respectful learning—not appropriation—and
-            centers tribal nations as authoritative sources for their own histories.
-          </p>
 
           <div className="mt-10 flex flex-wrap gap-4">
-            <Button href="/internships">Internship Program</Button>
+            <Button href="/research">Research Framework</Button>
+            <Button href="/internships" variant="outline">
+              Internship Program
+            </Button>
             <Button href="/contact" variant="outline">
               Contact Us
             </Button>

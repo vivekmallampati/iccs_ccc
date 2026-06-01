@@ -7,7 +7,7 @@ import { FormEvent, useState } from "react";
 import { Input } from "@/components/ui/Input";
 import { Button } from "@/components/ui/Button";
 import { Alert } from "@/components/ui/Alert";
-import { CccsLogo } from "@/components/ui/CccsLogo";
+import { RiseLogo } from "@/components/ui/RiseLogo";
 
 function LoginForm() {
   const router = useRouter();
@@ -55,7 +55,7 @@ export default function AdminLoginPage() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-sand-100 px-4">
       <div className="w-full max-w-md rounded-lg border border-sand-200 bg-white p-8 shadow-sm">
-        <CccsLogo variant="light" className="mx-auto" />
+        <RiseLogo variant="light" size="hero" className="mx-auto" />
         <h1 className="mt-6 text-xl font-bold text-forest-900 font-serif text-center">Admin Login</h1>
         <Suspense fallback={<p className="mt-8 text-sm">Loading…</p>}>
           <LoginForm />

@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Donate",
-  description: "Support the Charles Curtis Center through ICCS Global.",
+  description: "Support Global RISE Center through ICCS Global.",
 };
 
 export default async function DonatePage() {
@@ -15,23 +15,23 @@ export default async function DonatePage() {
     <>
       <PageHero
         title="Support Our Mission"
-        subtitle="Your generosity helps Native American youth access research internships and cultural heritage programs."
+        subtitle="Your generosity advances Indigenous knowledge, cultural resilience, and community empowerment worldwide."
         compact
       />
       <section className="mx-auto max-w-2xl px-4 py-16 sm:px-6 lg:px-8 text-center">
         <div className="prose-content text-left">
           <p>
-            The Charles Curtis Center operates under the 501(c)(3) of ICCS USA. Donations
-            are processed through our parent organization, ICCS Global, ensuring your
-            contribution supports programs for cultural heritage, language preservation,
-            and youth research.
+            Global RISE Center operates under the 501(c)(3) of ICCS USA. Donations are
+            processed through our parent organization, ICCS Global, ensuring your
+            contribution supports Indigenous research, cultural preservation, environmental
+            stewardship, and community empowerment.
           </p>
           <h2>What your gift supports</h2>
           <ul>
-            <li>Research internships for Native American youth</li>
-            <li>Seminars, workshops, and community gatherings</li>
-            <li>Educational resources on Indigenous histories and values</li>
-            <li>Partnerships with elders and knowledge keepers</li>
+            <li>Research internships and youth leadership development</li>
+            <li>Seminars, workshops, and global knowledge exchange</li>
+            <li>Indigenous Knowledge Atlas and Living Heritage Archive initiatives</li>
+            <li>Partnerships with elders, knowledge keepers, and communities worldwide</li>
           </ul>
         </div>
         <div className="mt-10">

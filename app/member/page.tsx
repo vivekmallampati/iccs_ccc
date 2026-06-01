@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Become a Member",
-  description: "Join the Charles Curtis Center community.",
+  description: "Join the Global RISE Center community.",
 };
 
 export default function MemberPage() {
@@ -12,7 +12,7 @@ export default function MemberPage() {
     <>
       <PageHero
         title="Become a Member"
-        subtitle="Join our growing circle of supporters, learners, and advocates for cultural heritage and language preservation."
+        subtitle="Join our growing circle of supporters, learners, and advocates for Indigenous stewardship, cultural resilience, and empowerment."
         compact
       />
       <section className="py-12 md:py-16">

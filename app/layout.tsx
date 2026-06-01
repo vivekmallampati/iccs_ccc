@@ -23,15 +23,15 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: {
-    default: "Charles Curtis Center | World Ancient Traditions & Cultural Heritage",
-    template: "%s | Charles Curtis Center",
+    default: "Global RISE Center | Indigenous Stewardship & Empowerment",
+    template: "%s | Global RISE Center",
   },
   description:
-    "Research internships and programs for Native American youth in cultural heritage and language preservation. Affiliated with ICCS USA.",
+    "Global Research Institute for Indigenous Stewardship and Empowerment—advancing Indigenous knowledge, cultural resilience, and community empowerment. Affiliated with ICCS USA.",
   openGraph: {
     type: "website",
     locale: "en_US",
-    siteName: "Charles Curtis Center",
+    siteName: "Global RISE Center",
   },
 };
 

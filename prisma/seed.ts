@@ -25,7 +25,7 @@ async function main() {
   const settings = [
     { key: "donateUrl", value: "https://www.iccsglobal.org/" },
     { key: "iccsParentUrl", value: "https://www.iccsglobal.org/" },
-    { key: "siteName", value: "Charles Curtis Center" },
+    { key: "siteName", value: "Global RISE Center" },
     { key: "address", value: "2012 R St NW, Washington, DC 20009, USA" },
     { key: "charityLine", value: "Operates under ICCS USA 501(c)(3)" },
   ];

@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Internships",
   description:
-    "Research internships for Native American youth in cultural heritage and language preservation.",
+    "Research internships connecting youth with mentors in Indigenous stewardship, cultural heritage, and community-centered scholarship.",
 };
 
 export default function InternshipsPage() {
@@ -14,23 +14,27 @@ export default function InternshipsPage() {
     <>
       <PageHero
         title="Research Internships"
-        subtitle="For Native American youth passionate about cultural heritage, language preservation, and community-centered research."
+        subtitle="For youth and emerging leaders passionate about Indigenous knowledge, cultural heritage, language preservation, and community-centered research."
       />
       <div className="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
         <FadeIn>
           <div className="prose-content">
             <h2>Program Overview</h2>
             <p>
-              Our internship program connects youth with mentors, elders, and scholars
-              working in heritage research, language revitalization, and sustainability.
-              Interns develop skills in ethical research, documentation, and public
-              engagement—always guided by respect for tribal sovereignty and community
-              protocols.
+              Global RISE connects youth with mentors, elders, and scholars working
+              across our five research pillars—from ecological stewardship and living
+              knowledge systems to community wellbeing, spiritual heritage, and
+              Indigenous futures. Interns develop skills in ethical research,
+              documentation, and public engagement—always guided by respect for
+              Indigenous sovereignty and community protocols.
             </p>
             <h2>Who Can Apply</h2>
             <ul>
-              <li>Native American youth ages 14–35</li>
-              <li>Interest in cultural heritage, Indigenous values, or language preservation</li>
+              <li>Indigenous and allied youth ages 14–35</li>
+              <li>
+                Interest in Indigenous stewardship, cultural heritage, language
+                preservation, or community empowerment
+              </li>
               <li>Commitment to community benefit and ethical research standards</li>
             </ul>
             <h2>What You Will Need</h2>

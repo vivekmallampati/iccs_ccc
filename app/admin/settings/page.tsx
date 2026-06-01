@@ -12,7 +12,7 @@ export default async function AdminSettingsPage() {
   const defaults = {
     donateUrl: "https://www.iccsglobal.org/",
     iccsParentUrl: "https://www.iccsglobal.org/",
-    siteName: "Charles Curtis Center",
+    siteName: "Global RISE Center",
     address: "2012 R St NW, Washington, DC 20009, USA",
     charityLine: "Operates under ICCS USA 501(c)(3)",
   };
